@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+<title id="title">Graph-aware model editing · research concept</title><desc id="desc">Knowledge graph structure guides adaptive locality for targeted model edits, measured against success and retention</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1420"/><stop offset="1" stop-color="#142437"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1b3045"/><stop offset="1" stop-color="#101e2e"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#68d9f5"/><stop offset="1" stop-color="#2874a9"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#a7e58d"/><stop offset="1" stop-color="#3e9c83"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1600" height="720" rx="28" fill="url(#bg)"/>
+<g opacity=".13" stroke="#90b5d3"><path d="M70 630H1530M70 670H1530"/><path d="M120 120V640M1480 120V640"/></g>
+<text x="84" y="82" fill="#eff7ff" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="700">Graph-aware model editing · research concept</text>
+<text x="86" y="119" fill="#91a9bd" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="2">KNOWLEDGE GRAPH STRUCTURE GUIDES ADAPTIVE LOCALITY FOR TARGETED MODEL EDITS, MEASURED AGAINST SUCCESS AND RETENTION</text>
+
+<g stroke="#6b9bbc" stroke-width="3" fill="none" opacity=".85">
+<path d="M190 330 300 230 420 320 520 230 620 330 740 230 840 330"/>
+<path d="M190 330 300 430 420 320 520 430 620 330 740 430 840 330"/>
+<path d="M300 230 520 230 740 230M300 430 520 430 740 430"/>
+</g>
+<g fill="#318bb7" stroke="#bcecff" stroke-width="3"><circle cx="190" cy="330" r="20"/><circle cx="300" cy="230" r="22"/><circle cx="300" cy="430" r="22"/><circle cx="420" cy="320" r="25"/><circle cx="520" cy="230" r="22"/><circle cx="520" cy="430" r="22"/><circle cx="620" cy="330" r="24"/><circle cx="740" cy="230" r="22"/><circle cx="740" cy="430" r="22"/><circle cx="840" cy="330" r="20"/></g>
+<circle cx="420" cy="320" r="43" fill="none" stroke="#b5e78e" stroke-width="4"/><circle cx="420" cy="320" r="10" fill="#d9ffad"/>
+<text x="420" y="500" text-anchor="middle" fill="#bdd3e4" font-family="Inter,Arial" font-size="18" font-weight="700">Knowledge graph</text>
+<g>
+<rect x="956" y="232" width="540" height="145" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="950" y="220" width="540" height="145" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="972" y="242" width="9" height="101" rx="4" fill="url(#blue)"/>
+<text x="1002" y="275" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">ADAPTIVE LOCALITY</text>
+<text x="1002" y="323" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Select neighbourhood</text>
+<text x="1002" y="365" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Graph topology · centrality signals</text>
+</g>
+<g>
+<rect x="956" y="417" width="540" height="145" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="950" y="405" width="540" height="145" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="972" y="427" width="9" height="101" rx="4" fill="url(#green)"/>
+<text x="1002" y="460" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">EDIT EVALUATION</text>
+<text x="1002" y="508" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Measure trade-offs</text>
+<text x="1002" y="550" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Edit success · locality · retention</text>
+</g>
+<path d="M865 330 H905 l-10 -9 m10 9 -10 9" stroke="#78cbe7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="84" y="676" fill="#7892a9" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2">PAYAM FIROUZFAR · AI ENGINEERING / APPLIED RESEARCH</text>
+</svg>

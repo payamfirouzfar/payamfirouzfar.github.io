@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+<title id="title">Data systems & network analytics</title><desc id="desc">Two complementary foundations: warehouse pipelines and graph/network structure exploration</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1420"/><stop offset="1" stop-color="#142437"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1b3045"/><stop offset="1" stop-color="#101e2e"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#68d9f5"/><stop offset="1" stop-color="#2874a9"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#a7e58d"/><stop offset="1" stop-color="#3e9c83"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1600" height="720" rx="28" fill="url(#bg)"/>
+<g opacity=".13" stroke="#90b5d3"><path d="M70 630H1530M70 670H1530"/><path d="M120 120V640M1480 120V640"/></g>
+<text x="84" y="82" fill="#eff7ff" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="700">Data systems & network analytics</text>
+<text x="86" y="119" fill="#91a9bd" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="2">TWO COMPLEMENTARY FOUNDATIONS: WAREHOUSE PIPELINES AND GRAPH/NETWORK STRUCTURE EXPLORATION</text>
+
+<g>
+<rect x="91" y="237" width="330" height="205" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="85" y="225" width="330" height="205" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="107" y="247" width="9" height="161" rx="4" fill="url(#blue)"/>
+<text x="137" y="280" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">DATA ENGINEERING</text>
+<text x="137" y="328" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Source → ETL</text>
+<text x="137" y="370" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Python prep · SSIS</text>
+</g>
+<g>
+<rect x="491" y="237" width="330" height="205" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="485" y="225" width="330" height="205" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="507" y="247" width="9" height="161" rx="4" fill="url(#green)"/>
+<text x="537" y="280" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">ANALYTICS</text>
+<text x="537" y="328" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Warehouse & cube</text>
+<text x="537" y="370" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">SSAS · Power BI</text>
+</g>
+<path d="M425 325 H455 l-10 -9 m10 9 -10 9" stroke="#78cbe7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#6b9bbc" stroke-width="3" fill="none"><path d="M1040 270 1160 220 1285 290 1390 220 1460 340 1320 420 1180 390 1040 270"/><path d="M1160 220 1180 390M1285 290 1320 420M1040 270 1320 420M1285 290 1390 220"/></g>
+<g fill="#5bb7d9" stroke="#d3f4ff" stroke-width="3"><circle cx="1040" cy="270" r="18"/><circle cx="1160" cy="220" r="20"/><circle cx="1285" cy="290" r="25"/><circle cx="1390" cy="220" r="18"/><circle cx="1460" cy="340" r="18"/><circle cx="1320" cy="420" r="18"/><circle cx="1180" cy="390" r="18"/></g>
+<text x="1250" y="510" text-anchor="middle" fill="#b7c8d7" font-family="Inter,Arial" font-size="18" font-weight="700">Network structure · centrality · connectivity</text>
+<text x="85" y="520" fill="#b7c8d7" font-family="Inter,Arial" font-size="19">Analytical systems</text>
+<text x="85" y="555" fill="#91a9bd" font-family="Inter,Arial" font-size="16">ETL · dimensions · cube modeling · reporting</text>
+
+<text x="84" y="676" fill="#7892a9" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2">PAYAM FIROUZFAR · AI ENGINEERING / APPLIED RESEARCH</text>
+</svg>

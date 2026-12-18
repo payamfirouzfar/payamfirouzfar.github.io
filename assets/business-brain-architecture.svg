@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+<title id="title">Adaptive Business Brain · company knowledge assistant</title><desc id="desc">Local language model and retrieval system connect internal company knowledge to customer and sales workflows</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1420"/><stop offset="1" stop-color="#142437"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1b3045"/><stop offset="1" stop-color="#101e2e"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#68d9f5"/><stop offset="1" stop-color="#2874a9"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#a7e58d"/><stop offset="1" stop-color="#3e9c83"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1600" height="720" rx="28" fill="url(#bg)"/>
+<g opacity=".13" stroke="#90b5d3"><path d="M70 630H1530M70 670H1530"/><path d="M120 120V640M1480 120V640"/></g>
+<text x="84" y="82" fill="#eff7ff" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="700">Adaptive Business Brain · company knowledge assistant</text>
+<text x="86" y="119" fill="#91a9bd" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="2">LOCAL LANGUAGE MODEL AND RETRIEVAL SYSTEM CONNECT INTERNAL COMPANY KNOWLEDGE TO CUSTOMER AND SALES WORKFLOWS</text>
+
+<g>
+<rect x="91" y="232" width="310" height="210" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="85" y="220" width="310" height="210" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="107" y="242" width="9" height="166" rx="4" fill="url(#blue)"/>
+<text x="137" y="275" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">KNOWLEDGE</text>
+<text x="137" y="323" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Company content</text>
+<text x="137" y="365" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Documents · policies · CRM context</text>
+</g>
+<g>
+<rect x="491" y="232" width="310" height="210" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="485" y="220" width="310" height="210" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="507" y="242" width="9" height="166" rx="4" fill="url(#blue)"/>
+<text x="537" y="275" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">RETRIEVAL</text>
+<text x="537" y="323" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Knowledge layer</text>
+<text x="537" y="365" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">PostgreSQL · pgvector</text>
+</g>
+<g>
+<rect x="891" y="232" width="280" height="210" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="885" y="220" width="280" height="210" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="907" y="242" width="9" height="166" rx="4" fill="url(#green)"/>
+<text x="937" y="275" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">LOCAL MODEL</text>
+<text x="937" y="323" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Llama 3</text>
+<text x="937" y="365" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Grounded response generation</text>
+</g>
+<g>
+<rect x="1261" y="232" width="260" height="210" rx="19" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="1255" y="220" width="260" height="210" rx="19" fill="url(#panel)" stroke="#38516a" stroke-width="2"/>
+<rect x="1277" y="242" width="9" height="166" rx="4" fill="url(#blue)"/>
+<text x="1307" y="275" fill="#91b4c9" font-family="Inter,Arial" font-size="15" letter-spacing="1.5">WORKFLOW</text>
+<text x="1307" y="323" fill="#f3f8fd" font-family="Inter,Arial" font-size="26" font-weight="700">Business UI</text>
+<text x="1307" y="365" fill="#b5c5d3" font-family="Inter,Arial" font-size="17">Customer · Sales support</text>
+</g>
+<path d="M405 325 H455 l-10 -9 m10 9 -10 9" stroke="#78cbe7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M805 325 H855 l-10 -9 m10 9 -10 9" stroke="#78cbe7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M1175 325 H1225 l-10 -9 m10 9 -10 9" stroke="#78cbe7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g><rect x="85" y="485" width="1430" height="104" rx="16" fill="#102a36" stroke="#376c78"/><text x="120" y="525" fill="#bce9dd" font-family="Inter,Arial" font-size="18" font-weight="700">Application architecture</text><text x="120" y="559" fill="#91bdc0" font-family="Inter,Arial" font-size="16">FastAPI backend  ·  PostgreSQL + pgvector  ·  local LLM / RAG pipeline</text></g>
+
+<text x="84" y="676" fill="#7892a9" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2">PAYAM FIROUZFAR · AI ENGINEERING / APPLIED RESEARCH</text>
+</svg>
