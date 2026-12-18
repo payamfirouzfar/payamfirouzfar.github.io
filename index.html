@@ -1,327 +1,53 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Payam Firouzfar | AI Engineer – LLMs, RAG & Applied Generative AI</title>
-<meta name="description" content="AI Engineer building RAG systems, LLM tooling and computer-vision pipelines. MSc Data Science & Business Informatics, University of Pisa. Model editing, continual learning, MLOps.">
-<meta name="author" content="Payam Firouzfar">
-<meta property="og:title" content="Payam Firouzfar – AI Engineer">
-<meta property="og:description" content="RAG, LLMs, model editing and production computer vision. Interactive résumé and projects.">
-<meta property="og:type" content="profile">
-<meta property="og:image" content="https://avatars.githubusercontent.com/u/78821356?v=4&s=400">
-<meta name="theme-color" content="#0f172a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><meta name="author" content="Payam Firouzfar">
+<meta name="description" content="Payam Firouzfar — AI Engineer working on reliable LLM applications, RAG infrastructure, model editing and applied machine learning.">
+<meta property="og:type" content="website"><meta property="og:title" content="Payam Firouzfar — AI Engineer"><meta property="og:description" content="Building useful, reliable and testable AI systems."><meta property="og:image" content="https://avatars.githubusercontent.com/u/78821356?v=4">
+<title>Payam Firouzfar — AI Engineer & Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
-<script>
-  try {
-    var t = localStorage.getItem("theme");
-    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    document.documentElement.setAttribute("data-theme", t);
-  } catch (e) {}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Payam Firouzfar","jobTitle":"AI Engineer","email":"mailto:firouzfarpayam@gmail.com","url":"https://github.com/payamfirouzfar","sameAs":["https://github.com/payamfirouzfar","https://linkedin.com/in/payamfirouz"],"alumniOf":["University of Pisa","Malek Ashtar University of Tehran"]}
-</script>
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Payam Firouzfar","jobTitle":"AI Engineer","url":"https://payamfirouzfar.github.io","sameAs":["https://github.com/payamfirouzfar","https://linkedin.com/in/payamfirouz"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="Payam Firouzfar – home"><span class="dot"></span>PF</a>
-    <nav aria-label="Primary" id="menu">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav-actions">
-      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
-        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-      </button>
-      <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-  </div>
-  <div class="progress" id="progress"></div>
-</header>
-
+<header class="nav" id="top"><div class="wrap nav-in">
+<a class="brand" href="#top"><span class="brand-mark">P<span>F</span></span>Payam Firouzfar</a>
+<nav id="menu" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><a class="nav-github" href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">GitHub ↗</a><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button><button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</div><div class="progress" id="progress"></div></header>
 <main id="main">
-
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy reveal">
-      <p class="eyebrow"><span class="pulse"></span> Open to AI / LLM Engineer roles · Pisa, Italy</p>
-      <h1>Payam Firouzfar</h1>
-      <p class="role">AI Engineer <span class="sep">|</span> LLMs, RAG &amp; Applied Generative AI</p>
-      <p class="lead">I build and ship language-model systems that people actually use, from <strong>retrieval-augmented clinical assistants</strong> to <strong>production computer-vision pipelines</strong>. An MBA plus hands-on PyTorch, LLM and MLOps engineering means I care as much about business value as model quality.</p>
-      <div class="cta">
-        <a class="btn primary" href="#contact">Hire me</a>
-        <a class="btn" href="#projects">See projects</a>
-        <button class="btn ghost" id="printBtn" type="button">Download CV (PDF)</button>
-      </div>
-      <ul class="social" aria-label="Links">
-        <li><a href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/payamfirouz" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="mailto:firouzfarpayam@gmail.com">Email</a></li>
-      </ul>
-    </div>
-    <aside class="hero-card reveal" aria-label="Quick facts">
-      <div class="avatar">
-        <img src="https://avatars.githubusercontent.com/u/78821356?v=4&s=300" alt="Portrait of Payam Firouzfar" width="132" height="132" onerror="this.parentNode.classList.add('noimg');this.remove()">
-        <span class="initials" aria-hidden="true">PF</span>
-      </div>
-      <dl class="facts">
-        <div><dt>Now</dt><dd>MSc thesis, University of Pisa</dd></div>
-        <div><dt>Focus</dt><dd>Model editing · RAG · MLOps</dd></div>
-        <div><dt>Languages</dt><dd>Persian · English C1 · Italian A2</dd></div>
-      </dl>
-    </aside>
-  </div>
-</section>
-
-<!-- STATS -->
-<section class="stats wrap reveal" aria-label="Highlights">
-  <div class="stat"><b data-count="406">406</b><span>automated tests in my open-source RAG framework</span></div>
-  <div class="stat"><b data-count="12" data-suffix="+">12+</b><span>graduate-level ML/DL courses completed</span></div>
-  <div class="stat"><b data-count="3" data-prefix="" data-suffix="">3</b><span>production AI systems delivered (RAG, vision, edge)</span></div>
-  <div class="stat"><b>Top 0.01%</b><span>national university entrance exam (~900,000 candidates)</span></div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="sec wrap">
-  <div class="sec-head reveal"><span class="kicker">01</span><h2>About</h2></div>
-  <div class="about reveal">
-    <p>AI Engineer who ships <strong>grounded, privacy-aware AI</strong> for healthcare and industrial clients. I own the whole lifecycle: ingestion, retrieval, evaluation, containerisation and deployment, so client teams can run and update models without me.</p>
-    <p>Right now I am completing an MSc at the <strong>University of Pisa</strong> with a thesis on <strong>model editing and continual learning</strong> for transformer LLMs: a lifelong-learning framework that lets models be refined for targeted behaviours without retraining from scratch.</p>
-    <div class="chips">
-      <span class="chip hot">RAG</span><span class="chip hot">LLMs</span><span class="chip hot">Model Editing</span><span class="chip">PyTorch</span><span class="chip">FastAPI</span><span class="chip">Docker &amp; Kubernetes</span><span class="chip">Computer Vision</span>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience" class="sec wrap">
-  <div class="sec-head reveal"><span class="kicker">02</span><h2>Experience</h2></div>
-  <div class="timeline">
-
-    <article class="job reveal">
-      <div class="when">2023 – 2026</div>
-      <div class="what">
-        <h3>AI &amp; Computer Vision Engineer <span class="at">· Tajali Group</span></h3>
-        <p class="sub">End-to-end AI systems for healthcare and industrial clients.</p>
-        <ul>
-          <li>Built a <strong>clinical RAG assistant</strong> answering patient questions <strong>only from authorised nursing textbooks</strong>, cutting ungrounded (hallucinated) responses by <strong>~10%</strong> versus a plain-LLM baseline.</li>
-          <li>Owned the <strong>full retrieval lifecycle</strong>: ingestion, chunking, embeddings and semantic search over <strong>FAISS and ChromaDB</strong>, with <strong>source citations</strong> on every answer.</li>
-          <li>Delivered a <strong>privacy-preserving patient fall-detection</strong> system using pose estimation; all video stays <strong>on-device</strong>, so no raw footage is stored or transmitted.</li>
-          <li>Containerised each system with <strong>Docker and Kubernetes</strong>, letting client teams deploy, monitor and update models <strong>without ongoing support</strong>.</li>
-        </ul>
-        <div class="tags"><span>RAG</span><span>FAISS</span><span>ChromaDB</span><span>Pose estimation</span><span>Docker</span><span>Kubernetes</span></div>
-      </div>
-    </article>
-
-    <article class="job reveal">
-      <div class="when">2019 – 2023</div>
-      <div class="what">
-        <h3>Independent Study in ML &amp; Deep Learning</h3>
-        <ul>
-          <li>Completed <strong>12+ graduate-level courses</strong> from Stanford, Columbia and Imperial College London (ML, deep learning, distributed optimisation).</li>
-          <li>Shipped end-to-end projects: <strong>fraud detection, music generation, time-series forecasting</strong>.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="job reveal">
-      <div class="when">2017 – 2019</div>
-      <div class="what">
-        <h3>Data Analyst &amp; BI Analyst <span class="at">· Arvand Company, Iran</span></h3>
-        <ul>
-          <li>Cleaned and structured messy operational data, <strong>reducing recurring data errors by ~5%</strong>.</li>
-          <li>Built <strong>Power BI dashboards</strong> on customer segmentation and retention used by leadership for day-to-day decisions.</li>
-        </ul>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="sec wrap">
-  <div class="sec-head reveal"><span class="kicker">03</span><h2>Projects</h2></div>
-
-  <h3 class="sub-h reveal">Featured</h3>
-  <div class="grid feat">
-    <article class="card big reveal">
-      <span class="badge">2026 · Open source</span>
-      <h4>RAG-Module</h4>
-      <p>A Python framework for <strong>modular, reusable RAG workflows</strong>. Pipelines are composed from <code>Module</code>, <code>Sequential</code>, <code>Block</code> and <code>CompositionGraph</code>, with <strong>component-level evaluation</strong> so retrieval and execution are easy to test and debug.</p>
-      <ul class="mini"><li><strong>406 automated tests</strong> on Python 3.10–3.12</li><li>pytest + GitHub Actions CI</li></ul>
-      <div class="tags"><span>Python</span><span>RAG</span><span>pytest</span><span>GitHub Actions</span></div>
-      <a class="link" href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">View on GitHub →</a>
-    </article>
-
-    <article class="card big reveal">
-      <span class="badge">Clinical AI</span>
-      <h4>Grounded Clinical RAG Assistant</h4>
-      <p>Answers patient questions strictly from <strong>authorised nursing textbooks</strong> with citations, cutting ungrounded answers by <strong>~10%</strong> against a plain-LLM baseline. Full pipeline: ingestion, chunking, embeddings, FAISS/ChromaDB search.</p>
-      <div class="tags"><span>FAISS</span><span>ChromaDB</span><span>Embeddings</span><span>Citations</span></div>
-    </article>
-
-    <article class="card big reveal">
-      <span class="badge">Computer vision</span>
-      <h4>Privacy-Preserving Fall Detection</h4>
-      <p>Pose-estimation system that detects patient falls with <strong>all video processed on-device</strong>, so no raw footage is ever stored or transmitted. Packaged with Docker/Kubernetes for client deployment.</p>
-      <div class="tags"><span>Pose estimation</span><span>Edge inference</span><span>OpenCV</span></div>
-    </article>
-
-    <article class="card big reveal">
-      <span class="badge">MSc thesis · University of Pisa</span>
-      <h4>Lifelong Model Editing for LLMs</h4>
-      <p>A <strong>lifelong-learning framework</strong> that lets transformer LLMs be refined for targeted behaviours using continual learning and model-editing methods (<strong>GRACE, MEMIT, WISE</strong>).</p>
-      <div class="tags"><span>Model editing</span><span>Continual learning</span><span>Transformers</span></div>
-    </article>
-  </div>
-
-  <h3 class="sub-h reveal">More machine-learning work</h3>
-  <div class="grid">
-    <article class="card reveal">
-      <h4>Fraud Detection with GNNs</h4>
-      <p>Credit-card fraud detector using <strong>TensorFlow, XGBoost and heterogeneous graph neural networks</strong>, tuned to balance catch rate against the business cost of false positives.</p>
-      <div class="tags"><span>GNN</span><span>XGBoost</span><span>TensorFlow</span></div>
-    </article>
-    <article class="card reveal">
-      <h4>Music Generation (LSTM &amp; Transformers)</h4>
-      <p>Sequence models in TensorFlow/Keras that learn and reproduce musical structure, a study of generative deep-learning architectures.</p>
-      <div class="tags"><span>LSTM</span><span>Transformers</span><span>Keras</span></div>
-    </article>
-    <article class="card reveal">
-      <h4>Big-Data Rental Pricing</h4>
-      <p>Distributed pricing pipeline in <strong>Python, Hadoop and PySpark</strong> on a clustered environment.</p>
-      <div class="tags"><span>PySpark</span><span>Hadoop</span></div>
-    </article>
-  </div>
-
-  <h3 class="sub-h reveal">From my GitHub</h3>
-  <p class="note reveal">Coursework and learning exercises, published openly. Each repo is linked.</p>
-  <div class="grid" id="repos">
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/gurobi-supply-chain-optimization" target="_blank" rel="noopener">
-      <h4>gurobi-supply-chain-optimization</h4>
-      <p>Three operations-research exercises in Gurobi: two transportation models (factory capacity vs store demand) and a multi-period cash-allocation model, with objective and constraints written directly in Python.</p>
-      <div class="tags"><span>Gurobi</span><span>Optimisation</span><span>Jupyter</span></div>
-    </a>
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/convex-constraint-algorithms" target="_blank" rel="noopener">
-      <h4>convex-constraint-algorithms</h4>
-      <p>MATLAB exercises on equality-constrained optimisation: a quadratic program solved through its KKT system (checked against <code>quadprog</code>) and an equality-constrained Newton method.</p>
-      <div class="tags"><span>MATLAB</span><span>KKT</span><span>Newton method</span></div>
-    </a>
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/Social-Network-Analytics" target="_blank" rel="noopener">
-      <h4>Social-Network-Analytics</h4>
-      <p>Two-part graph and network analytics notebooks.</p>
-      <div class="tags"><span>Graph analytics</span><span>Jupyter</span></div>
-    </a>
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/natural-language-processing" target="_blank" rel="noopener">
-      <h4>natural-language-processing</h4>
-      <p>NLP project from the Python for Data Science and Machine Learning bootcamp, working with a Yelp reviews dataset.</p>
-      <div class="tags"><span>NLP</span><span>Jupyter</span></div>
-    </a>
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/time-series-analysis-exercises-LSTM" target="_blank" rel="noopener">
-      <h4>time-series-analysis-exercises-LSTM</h4>
-      <p>RNN/LSTM time-series forecasting exercises (miles-traveled series) from a Python for Time Series Data Analysis course.</p>
-      <div class="tags"><span>RNN</span><span>LSTM</span><span>Time series</span></div>
-    </a>
-    <a class="card repo reveal" href="https://github.com/payamfirouzfar/pytorch" target="_blank" rel="noopener">
-      <h4>pytorch</h4>
-      <p>Deep neural network notebooks with PyTorch, including VAE helper functions.</p>
-      <div class="tags"><span>PyTorch</span><span>VAE</span></div>
-    </a>
-  </div>
-  <p class="more reveal"><a class="btn" href="https://github.com/payamfirouzfar?tab=repositories" target="_blank" rel="noopener">All 28 repositories on GitHub →</a></p>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="sec wrap">
-  <div class="sec-head reveal"><span class="kicker">04</span><h2>Skills</h2></div>
-  <div class="skills">
-    <div class="skill reveal"><h4>LLMs &amp; Generative AI</h4><div class="tags big"><span class="hot">RAG</span><span class="hot">Transformers</span><span>Embeddings</span><span>Prompt design</span><span class="hot">Model editing</span><span>Continual learning</span><span>Transfer learning</span><span>Explainable AI</span></div></div>
-    <div class="skill reveal"><h4>Fine-tuning &amp; Model Editing</h4><div class="tags big"><span>SFT</span><span>LoRA</span><span>QLoRA</span><span class="hot">GRACE</span><span class="hot">MEMIT</span><span class="hot">WISE</span></div></div>
-    <div class="skill reveal"><h4>Frameworks</h4><div class="tags big"><span class="hot">PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Hugging Face</span><span>FAISS</span><span>ChromaDB</span><span>LangChain-style pipelines</span></div></div>
-    <div class="skill reveal"><h4>MLOps &amp; Deployment</h4><div class="tags big"><span class="hot">Docker</span><span class="hot">Kubernetes</span><span>CI/CD (GitHub Actions)</span><span>ONNX</span><span>Edge inference</span><span>Model monitoring</span></div></div>
-    <div class="skill reveal"><h4>AI Backend &amp; APIs</h4><div class="tags big"><span class="hot">FastAPI</span><span>REST</span><span>Pydantic</span><span>Async Python</span><span>PostgreSQL</span><span>Redis</span><span>Vector databases</span></div></div>
-    <div class="skill reveal"><h4>Computer Vision</h4><div class="tags big"><span>YOLOv8</span><span>Segmentation</span><span>Pose estimation</span><span>OpenCV</span><span>Video pipelines</span></div></div>
-    <div class="skill reveal"><h4>Data &amp; Languages</h4><div class="tags big"><span class="hot">Python</span><span>C++</span><span>Java</span><span>SQL</span><span>PySpark</span><span>ETL</span><span>Power BI</span></div></div>
-    <div class="skill reveal"><h4>Cloud &amp; Data Platforms</h4><div class="tags big"><span>AWS</span><span>Azure</span><span>Kafka</span><span>Airflow</span><span>Spark</span><span>Terraform</span></div></div>
-    <div class="skill reveal"><h4>Frontend (familiar)</h4><div class="tags big"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span></div></div>
-  </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education" class="sec wrap">
-  <div class="sec-head reveal"><span class="kicker">05</span><h2>Education, Awards &amp; Learning</h2></div>
-  <div class="two">
-    <div>
-      <article class="edu reveal">
-        <span class="when">Expected Oct 2026</span>
-        <h3>MSc, Data Science &amp; Business Informatics</h3>
-        <p class="sub">University of Pisa, Italy</p>
-        <p>Thesis: model editing for generative AI, a lifelong-learning framework for refining transformer LLMs for targeted behaviours.</p>
-      </article>
-      <article class="edu reveal">
-        <span class="when">2015 – 2017</span>
-        <h3>Master of Business Administration</h3>
-        <p class="sub">Malek Ashtar University of Tehran, Iran</p>
-        <p><strong>Ranked 3rd nationally</strong> among all MBA graduates.</p>
-      </article>
-      <article class="edu reveal">
-        <span class="when">2018</span>
-        <h3>Publication</h3>
-        <p class="sub">7th Conference on Modern Management Sciences</p>
-        <p><em>Predicting Employee Retention in Banks Using Neural Networks and Explainable AI</em>, applied to staff turnover at Sepah Bank.</p>
-      </article>
-    </div>
-    <div>
-      <h3 class="sub-h reveal">Honours</h3>
-      <ul class="awards reveal">
-        <li><strong>Top 0.01%</strong> of ~900,000 candidates, National University Entrance Exam</li>
-        <li><strong>Rank 250 of 400,000</strong>, MBA national admission</li>
-        <li><strong>2nd place</strong>, National Mathematics Olympiad (Shiraz)</li>
-        <li><strong>Teaching Assistant</strong>, C++ workshops: supported 200+ undergraduates, lifted average lab scores by ~15%</li>
-      </ul>
-      <h3 class="sub-h reveal">Certificates</h3>
-      <ul class="certs reveal">
-        <li><strong>Generative AI with LLMs</strong><span>DeepLearning.AI &amp; AWS</span></li>
-        <li><strong>Retrieval Augmented Generation (RAG)</strong><span>DeepLearning.AI</span></li>
-        <li><strong>Agentic AI</strong><span>Andrew Ng, DeepLearning.AI</span></li>
-        <li><strong>AI Agents in LangGraph</strong><span>DeepLearning.AI / LangChain</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="sec wrap">
-  <div class="contact reveal">
-    <h2>Let's build something grounded.</h2>
-    <p>Looking for AI / LLM / RAG engineering roles. Based in Pisa, Italy; open to relocation and remote.</p>
-    <div class="cta center">
-      <a class="btn primary" href="mailto:firouzfarpayam@gmail.com">firouzfarpayam@gmail.com</a>
-      <a class="btn" href="https://linkedin.com/in/payamfirouz" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <p class="phone">+39 379 211 6665</p>
-  </div>
-</section>
-</main>
-
-<footer class="foot"><div class="wrap"><span>© <span id="year">2026</span> Payam Firouzfar</span><a href="#top">Back to top ↑</a></div></footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy reveal"><div class="availability"><i></i> AI ENGINEERING · APPLIED RESEARCH</div>
+<h1>Building AI that is<br><span class="gradient">useful, reliable &amp; testable.</span></h1>
+<p class="hero-intro">I’m <strong>Payam Firouzfar</strong> — an AI Engineer focused on LLM applications, retrieval systems, model editing, and applied machine learning. I turn research ideas into software that can be inspected, evaluated, and improved.</p>
+<div class="hero-actions"><a class="btn primary" href="#work">Explore my work <b>↘</b></a><a class="btn secondary" href="mailto:firouzfarpayam@gmail.com">Get in touch</a></div>
+<div class="social-row"><a href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/payamfirouz" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:firouzfarpayam@gmail.com">Email ↗</a></div></div>
+<aside class="hero-aside reveal"><div class="portrait-wrap"><div class="portrait-glow"></div><img class="portrait" src="https://avatars.githubusercontent.com/u/78821356?v=4" alt="Payam Firouzfar profile picture"><span class="portrait-tag">AI ENGINEER / BUILDER</span></div>
+<div class="hero-meta"><div><small>BASED IN</small><b>Italy</b></div><div><small>EDUCATION</small><b>MSc · University of Pisa</b></div><div><small>INTERESTS</small><b>LLMs · RAG · Model Editing</b></div></div></aside>
+</div><div class="orbit o1"></div><div class="orbit o2"></div></section>
+<div class="ticker"><div class="ticker-track"><span>LLM ENGINEERING</span><i>✳</i><span>RETRIEVAL SYSTEMS</span><i>✳</i><span>MODEL EDITING</span><i>✳</i><span>APPLIED ML</span><i>✳</i><span>AI SYSTEMS</span><i>✳</i><span>LLM ENGINEERING</span><i>✳</i><span>RETRIEVAL SYSTEMS</span></div></div>
+<section class="section wrap" id="about"><div class="section-heading reveal"><div><small>01 / THE PERSON</small><h2>About <em>me.</em></h2></div><p>Research-minded. Engineering-driven.</p></div>
+<div class="about-grid"><div class="about-copy reveal"><p class="large-copy">I work at the intersection of <em>machine learning research</em> and <em>practical software engineering.</em></p><p>My background combines data science, business informatics, and an MBA. I care about whether AI systems can be measured, understood, maintained, and connected to real problems — not only whether a model produces an answer.</p><p>My current interests include retrieval-augmented generation, modular AI infrastructure, continual learning, knowledge editing, and evaluation of language-model systems.</p></div>
+<div class="about-tiles reveal"><article><b>⌘ &nbsp; Engineering mindset</b><p>Clean interfaces, modular architecture, testing and observability.</p></article><article><b>◈ &nbsp; Research curiosity</b><p>Model behaviour, memory, knowledge updates and continual learning.</p></article><article><b>◎ &nbsp; Business perspective</b><p>Connecting technical decisions to measurable product value.</p></article></div></div></section>
+<section class="work-section section" id="work"><div class="wrap"><div class="section-heading reveal"><div><small>02 / SELECTED WORK</small><h2>Projects with a <em>purpose.</em></h2></div><p>A selection of open-source engineering and applied ML work.</p></div>
+<div class="project-grid">
+<article class="project-card featured reveal"><div class="visual visual-rag"><small>01 / AI INFRASTRUCTURE</small><div class="pipeline"><b>QUERY</b><i>→</i><b class="active">RETRIEVE</b><i>→</i><b>RANK</b><i>→</i><b>GENERATE</b></div><label>COMPOSABLE · INSPECTABLE · EVALUABLE</label></div><div class="project-body"><small class="kind">FLAGSHIP PROJECT · 2026 — PRESENT</small><h3>ragtorch <i class="status"></i></h3><p>A provider-independent Python framework for building RAG systems from composable, inspectable, and testable components. Inspired by PyTorch’s modularity, it focuses on execution, composition, observability, retrieval, and evaluation without locking users into a model or vector database.</p><div class="feature-list"><span>Composition graphs</span><span>Execution engine &amp; traces</span><span>BM25 + reciprocal rank fusion</span><span>Model-agnostic evaluation</span></div><div class="tags"><span>Python</span><span>RAG</span><span>Architecture</span><span>Testing</span></div><a class="project-link" href="https://github.com/payamfirouzfar/RAG-MODULE" target="_blank" rel="noopener">Explore repository <b>↗</b></a></div></article>
+<article class="project-card reveal"><div class="visual visual-agent"><small>02 / AGENTIC WORKFLOWS</small><div class="agent-map"><b>CAREER<br>OS</b><i class="n1">PROFILE</i><i class="n2">MATCH</i><i class="n3">VERIFY</i><i class="n4">APPROVE</i></div><label>HUMAN-IN-CONTROL AUTOMATION</label></div><div class="project-body"><small class="kind">AGENTIC AI · IN DEVELOPMENT</small><h3>AI Career OS</h3><p>An experimental assistant that structures a candidate profile, discovers and verifies job listings, ranks opportunities, and prepares application material. It uses provenance-aware claims and a human approval gate before consequential actions.</p><div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Ollama</span><span>Agents</span></div><a class="project-link" href="https://github.com/payamfirouzfar/workrag" target="_blank" rel="noopener">Explore repository <b>↗</b></a></div></article>
+<article class="project-card reveal"><div class="visual visual-edit"><small>03 / RESEARCH</small><div class="memory"><b>MODEL<br><small>PARAMETERS</small></b><i>↔</i><b>KNOWLEDGE<br><small>EDITS</small></b></div><label>EDIT · RETAIN · GENERALISE</label></div><div class="project-body"><small class="kind">MSc THESIS RESEARCH · UNIVERSITY OF PISA</small><h3>Graph-aware model editing</h3><p>Research exploring how graph structure and adaptive neighbourhood selection can support knowledge editing in language models, studying targeted updates alongside preservation of previously learned behaviour.</p><div class="tags"><span>Transformers</span><span>GRACE</span><span>Knowledge graphs</span><span>Evaluation</span></div><a class="project-link" href="https://github.com/payamfirouzfar/thesis_grace_test" target="_blank" rel="noopener">Explore research code <b>↗</b></a></div></article>
+<article class="project-card reveal"><div class="visual visual-data"><small>04 / DATA SCIENCE</small><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><label>FROM RAW SIGNAL TO MODEL</label></div><div class="project-body"><small class="kind">APPLIED MACHINE LEARNING</small><h3>Speech emotion &amp; data mining</h3><p>Exploratory and modelling work with RAVDESS acoustic features: preprocessing, feature selection, PCA, clustering, anomaly detection, class balancing, and supervised classification.</p><div class="tags"><span>Python</span><span>scikit-learn</span><span>PCA</span><span>Clustering</span></div><a class="project-link" href="https://github.com/payamfirouzfar/datamining" target="_blank" rel="noopener">Explore notebooks <b>↗</b></a></div></article>
+<article class="project-card reveal"><div class="visual visual-warehouse"><small>05 / DATA ENGINEERING</small><div class="warehouse"><b>CSV<br>DATA</b><i>→</i><b>ETL</b><i>→</i><b>OLAP<br>BI</b></div><label>DATA MODELING · ETL · ANALYTICS</label></div><div class="project-body"><small class="kind">DATA WAREHOUSING · ACADEMIC PROJECT</small><h3>Computer-sales data warehouse</h3><p>An academic data-warehousing project combining Python data preparation, SQL Server Integration Services, Analysis Services dimensions and cube definitions, and Power BI reporting templates.</p><div class="tags"><span>SQL Server</span><span>SSIS</span><span>SSAS</span><span>Power BI</span></div><a class="project-link" href="https://github.com/payamfirouzfar/LDS" target="_blank" rel="noopener">Explore repository <b>↗</b></a></div></article>
+<article class="project-card reveal"><div class="visual visual-graph"><small>06 / NETWORK SCIENCE</small><div class="network">◉────○────◉<br>╲ &nbsp; ╱ ╲ &nbsp; ╱<br>○────◉────○</div><label>STRUCTURE · CENTRALITY · CONNECTIONS</label></div><div class="project-body"><small class="kind">GRAPH ANALYTICS · ACADEMIC PROJECT</small><h3>Social network analytics</h3><p>Network analysis notebooks exploring graph structure and relationships — foundations for studying centrality, connectivity, communities, and network topology.</p><div class="tags"><span>Python</span><span>Graph theory</span><span>Analytics</span></div><a class="project-link" href="https://github.com/payamfirouzfar/Social-Network-Analytics" target="_blank" rel="noopener">Explore notebooks <b>↗</b></a></div></article>
+</div>
+<div class="more-projects reveal"><div><small>MORE EXPERIMENTS &amp; COURSEWORK</small><p>Optimization, NLP, sequence modelling, music generation and other explorations.</p></div><a class="btn secondary" href="https://github.com/payamfirouzfar?tab=repositories" target="_blank" rel="noopener">Browse all repositories ↗</a></div></div></section>
+<section class="section wrap" id="research"><div class="section-heading reveal"><div><small>03 / RESEARCH INTERESTS</small><h2>Questions worth <em>exploring.</em></h2></div><p>Making advanced AI systems more dependable and understandable.</p></div>
+<div class="research-grid"><article class="reveal"><small>01</small><h3>Reliable LLM systems</h3><p>Retrieval quality, grounding, citation correctness, failure analysis, evaluation and observability.</p></article><article class="reveal"><small>02</small><h3>Model editing &amp; memory</h3><p>Targeted knowledge updates, continual learning, edit locality, retention and generalisation.</p></article><article class="reveal"><small>03</small><h3>Graph-based intelligence</h3><p>Knowledge representation, graph structure, relational signals and topology-aware reasoning.</p></article><article class="reveal"><small>04</small><h3>Production AI engineering</h3><p>Composable architectures, reproducible experiments, deployment, testing and measurable quality.</p></article></div></section>
+<section class="stack-section section" id="stack"><div class="wrap"><div class="section-heading reveal"><div><small>04 / TOOLKIT</small><h2>Tools I <em>build with.</em></h2></div><p>A practical toolkit across modelling, data, and backend engineering.</p></div>
+<div class="stack-grid reveal"><article><h3>AI &amp; Machine Learning</h3><div><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>Hugging Face</span><span>Transformers</span><span>OpenCV</span></div></article><article><h3>LLM &amp; Retrieval</h3><div><span>RAG</span><span>Embeddings</span><span>FAISS</span><span>Chroma</span><span>pgvector</span><span>Ollama</span><span>Evaluation</span></div></article><article><h3>Backend &amp; Data</h3><div><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>SQL</span><span>PySpark</span><span>Power BI</span></div></article><article><h3>Engineering &amp; Delivery</h3><div><span>Git</span><span>Docker</span><span>Linux</span><span>pytest</span><span>GitHub Actions</span><span>REST APIs</span></div></article></div></div></section>
+<section class="section wrap education"><div class="section-heading reveal"><div><small>05 / BACKGROUND</small><h2>Education &amp; <em>perspective.</em></h2></div></div><div class="education-row reveal"><b>MSc</b><div><h3>Data Science and Business Informatics</h3><p>University of Pisa · Italy</p><small>Data science, machine learning, statistics, decision-making and business informatics.</small></div></div><div class="education-row reveal"><b>MBA</b><div><h3>Master of Business Administration</h3><p>Iran</p><small>A business foundation that informs how I think about product value, operations and decision-making.</small></div></div></section>
+<section class="contact-section" id="contact"><div class="wrap contact-inner reveal"><small>06 / LET’S CONNECT</small><h2>Have a meaningful<br><em>problem to solve?</em></h2><p>I’m interested in AI engineering, LLM/RAG systems, and applied research opportunities. Let’s talk about building something useful.</p><div class="contact-actions"><a class="btn primary" href="mailto:firouzfarpayam@gmail.com">Email me ↗</a><a class="btn light" href="https://linkedin.com/in/payamfirouz" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn light" href="https://github.com/payamfirouzfar" target="_blank" rel="noopener">GitHub ↗</a></div></div></section>
+</main><footer class="footer"><div class="wrap"><a class="footer-brand" href="#top">PF<span>.</span></a><span>Designed &amp; built by Payam Firouzfar · <b id="year">2026</b></span><a href="#top">Back to top ↑</a></div></footer>
+<script src="script.js"></script></body></html>
